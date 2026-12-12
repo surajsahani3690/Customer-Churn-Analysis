@@ -297,7 +297,7 @@ WHERE churn_score >= 70
 AND cancellation_date IS NULL
 ORDER BY churn_score DESC;
 
-# Q31. What are the most common cancellation reasons?
+-- Q31. What are the most common cancellation reasons?
 
 SELECT
     cancellation_reason,
@@ -307,7 +307,7 @@ WHERE cancellation_reason IS NOT NULL
 GROUP BY cancellation_reason
 ORDER BY total_cancellations DESC;
 
-# Q32. Which customers have the highest monthly charges but low CLTV?
+-- Q32. Which customers have the highest monthly charges but low CLTV?
 
 SELECT
     customerid,

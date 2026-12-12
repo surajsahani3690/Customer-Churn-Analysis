@@ -177,7 +177,7 @@ Customer-Churn-Analysis/
 
 ## Author
 
-**Your Name**
+**Suraj Sahani**
 
 Aspiring Data Analyst
 

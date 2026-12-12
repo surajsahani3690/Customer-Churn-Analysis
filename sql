@@ -115,7 +115,7 @@ WHERE cancellation_date IS NOT NULL
 GROUP BY cancellation_reason
 ORDER BY total_cancellations DESC;
 
-# Q17. Identify subscription plans having average CLTV greater than 500.
+-- Q17. Identify subscription plans having average CLTV greater than 500.
 
 SELECT
     plan_type,
@@ -126,7 +126,7 @@ HAVING AVG(cltv) > 500;
 
                -- Advance Level --
 
-# Q18. Find customers whose CLTV is greater than the overall average CLTV.
+-- Q18. Find customers whose CLTV is greater than the overall average CLTV.
 
 SELECT
     customerid,
@@ -138,7 +138,7 @@ WHERE cltv > (
 )
 ORDER BY cltv DESC;
 
-# Q19. Identify customers whose churn score is greater than the average churn score.
+-- Q19. Identify customers whose churn score is greater than the average churn score.
 
 SELECT
     customerid,
@@ -150,7 +150,7 @@ WHERE churn_score > (
 )
 ORDER BY churn_score DESC;
 
-# Q20. Find the subscription plan with the highest average monthly charges.
+-- Q20. Find the subscription plan with the highest average monthly charges.
 
 SELECT
     plan_type,
@@ -160,7 +160,7 @@ GROUP BY plan_type
 ORDER BY avg_charges DESC
 LIMIT 1;
 
-# Q21. Rank customers based on CLTV within each subscription plan using RANK().
+-- Q21. Rank customers based on CLTV within each subscription plan using RANK().
 
 SELECT
     customerid,
@@ -172,7 +172,7 @@ SELECT
     ) AS cltv_rank
 FROM db_subscription;
 
-# Q22. Categorize customers into High, Medium, and Low Value using CASE WHEN.
+-- Q22. Categorize customers into High, Medium, and Low Value using CASE WHEN.
 
 SELECT
     customerid,
@@ -184,7 +184,7 @@ SELECT
     END AS customer_category
 FROM db_subscription;
 
-# Q23. Find customers who have both cancelled their subscriptions and submitted support complaints.
+-- Q23. Find customers who have both cancelled their subscriptions and submitted support complaints.
 
 SELECT DISTINCT
     s.customerid,
@@ -196,7 +196,7 @@ INNER JOIN db_support sp
     ON s.customerid = sp.customerid
 WHERE s.cancellation_date IS NOT NULL;
 
-# Q24. Using a CTE, calculate average CSAT score for each customer and identify customers with an average CSAT below 30.
+-- Q24. Using a CTE, calculate average CSAT score for each customer and identify customers with an average CSAT below 30.
 
 WITH customer_csat AS (
     SELECT
@@ -212,7 +212,7 @@ SELECT
 FROM customer_csat
 WHERE avg_csat < 30;
 
-# Q25. Find the top 3 customers with the highest churn scores using DENSE_RANK().
+-- Q25. Find the top 3 customers with the highest churn scores using DENSE_RANK().
 
 WITH ranked_customers AS (
     SELECT
@@ -232,7 +232,7 @@ FROM ranked_customers
 WHERE churn_rank <= 3
 ORDER BY churn_rank;
 
-# Q26. Which subscription plan has the highest customer lifetime value?
+-- Q26. Which subscription plan has the highest customer lifetime value?
 
 SELECT
     plan_type,
@@ -252,7 +252,7 @@ FROM db_subscription
 GROUP BY subscription_type
 ORDER BY avg_cltv DESC;
 
-# Q28. Is monthly or annual subscription associated with more cancellations?
+-- Q28. Is monthly or annual subscription associated with more cancellations?
 
 SELECT
     contract_type,
@@ -277,7 +277,7 @@ SELECT
 FROM db_subscription
 GROUP BY contract_type;
 
-# Q29. Do customers with escalated complaints have lower CSAT scores?
+-- Q29. Do customers with escalated complaints have lower CSAT scores?
 
 SELECT
     escalations,

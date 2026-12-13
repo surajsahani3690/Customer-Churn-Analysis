@@ -1,0 +1,181 @@
+customerid,name,country,state,gender,dob,interests,pincode
+0002-ORFBO,keshav,India,Maharashtra,Male,1982-04-12 00:00:00,travel,
+0003-MKNFE,raghav,India,Karnataka,Male,1995-11-23 00:00:00,,
+0004-TLHLJ,lalita,India,Delhi,Female,1978-02-15 00:00:00,movie,
+0006-HFUPI,Pranav,India,Karnataka,Male,1983-11-10 00:00:00,job,
+0009-PMCJZ,tara,India,Meghalaya,Female,1981-07-12 00:00:00,,419479.0
+0011-IGKFF,mohan,India,Nagaland,Male,2001-08-30 00:00:00,,
+0013-EXCHZ,mira,India,Delhi,Female,1990-05-05 00:00:00,drama,
+0013-MHZWF,durga,,Delhi,Women,1988-12-10 00:00:00,,
+0013-SMEOE,mina,India,Meghalaya,Female,1976-09-21 00:00:00,,
+0014-BMAQU,madan,India,Rajasthan,Male,1999-03-14 00:00:00,,
+0015-UOCOJ,maya,,Kathmandu,Women,1985-07-07 00:00:00,,
+0016-QLJIS,arjun,Nepal,Kathmandu,Male,1993-10-29 00:00:00,,
+0017-DINOC,shiva,India,Maharashtra,Men,1997-01-22 00:00:00,,
+0017-IUDMW,rangadevi,India,Karnataka,Female,1981-06-18 00:00:00,,
+0018-NYROU,chitra,,Telangana,Female,2004-12-01 00:00:00,,
+0019-EFAEP,raju,India,Meghalaya,Female,1992-04-25 00:00:00,,
+0019-GFNTW,Madhav,India,Uttar Pradesh,Men,1979-11-11 00:00:00,,
+0020-INWCK,parvati,India,Delhi,Female,1986-02-28 00:00:00,job,
+0020-JDNXP,rikim,India,Meghalaya,Female,1994-08-19 00:00:00,,
+0021-IKXGC,vishakha,India,Rajasthan,Female,2000-09-02 00:00:00,,
+0022-TCJCI,raghvendra,India,Telangana,Male,1983-12-30 00:00:00,,
+0023-HGHWL,rishabh,India,Uttar Pradesh,Men,1991-05-14 00:00:00,,
+0023-UYUPN,sudevi,India,Maharashtra,Women,1977-10-06 00:00:00,,
+0166-NEGKO,nandini,India,Delhi,Female,1987-09-13 00:00:00,,387305.0
+0231-SDBBH,Swati,,West Bengal,Female,1997-05-14 00:00:00,,
+0241-ZYWEM,Neha,India,Rajasthan,Women,1987-06-08 00:00:00,job,
+0434-OSSKL,asha,India,Karnataka,Women,2000-12-18 00:00:00,cooking,
+0452-CZEZG,divya,India,Madhya Pradesh,Female,1974-02-10 00:00:00,music,782876.0
+0606-DZICV,naveen,,West Bengal,Male,2004-09-26 00:00:00,,
+0803-XTVXU,rahul,,West Bengal,Male,1970-09-16 00:00:00,,388259.0
+0832-CLHAU,nandini,India,Gujarat,Female,1990-07-19 00:00:00,travel,
+1070-KBQBD,priya,India,West Bengal,Female,1987-02-01 00:00:00,,666330.0
+1133-ZNDRY,gopal,India,West Bengal,Male,1990-05-06 00:00:00,gaming,546197.0
+1188-AQOCN,vikram,India,Kerala,Male,1975-11-02 00:00:00,,172895.0
+1315-WWWJI,ishaan,,Nagaland,Male,1995-12-04 00:00:00,,
+1375-QDMBJ,kiran,,Maharashtra,Women,1997-04-26 00:00:00,,140360.0
+1612-BSUCE,umesh,Nepal,Pokhara,Male,1986-11-16 00:00:00,,
+1633-NLSKR,Sachin,India,Punjab,Male,1991-10-15 00:00:00,,573517.0
+1746-UFUSM,sunita,India,Karnataka,Female,1970-05-06 00:00:00,,
+1776-PIULZ,tara,India,Kerala,Female,1973-03-26 00:00:00,,
+1796-DERPK,anita,India,Madhya Pradesh,Women,2000-12-07 00:00:00,,202411.0
+1824-AHFTR,priya,India,Uttar Pradesh,Female,2004-10-26 00:00:00,,
+1876-RNGQC,anil,India,Madhya Pradesh,Male,2003-11-04 00:00:00,fitness,717617.0
+1876-UEIPY,ketan,India,Tamil Nadu,Male,1996-07-12 00:00:00,travel,
+1894-KOGSA,nisha,,Karnataka,Female,1990-03-05 00:00:00,,793502.0
+1964-YOPBC,lokesh,Nepal,Bagmati,Male,1989-09-17 00:00:00,reading,44733.0
+2068-QTCAH,priya,India,Bihar,Female,1982-09-30 00:00:00,sports,798458.0
+2091-ZNXPR,pooja,India,Gujarat,Female,1995-01-27 00:00:00,gaming,784752.0
+2200-GXTEH,tara,,Meghalaya,Female,1979-08-11 00:00:00,cooking,
+2236-WHUKY,sachin,,Rajasthan,Male,1996-10-16 00:00:00,,
+2442-OVPDD,harish,India,Madhya Pradesh,Male,1980-06-30 00:00:00,,360787.0
+2529-BUGQK,hema,India,Meghalaya,Female,1978-12-16 00:00:00,fitness,255122.0
+2532-YGEUE,varun,India,Rajasthan,Male,1989-08-16 00:00:00,,
+2547-FTCJJ,,India,West Bengal,Female,1976-07-20 00:00:00,drama,
+2564-ALPHG,sanjay,India,,Men,1974-12-27 00:00:00,,
+2584-LOHZU,pranav,India,Rajasthan,Male,1983-01-25 00:00:00,,111641.0
+2634-ISHYV,amit,,Bagmati,Male,1986-09-30 00:00:00,sports,44791.0
+2705-GWLFO,rahul,India,Meghalaya,Male,2004-12-13 00:00:00,,
+2780-RHRQC,nitin,,Assam,Male,1981-05-13 00:00:00,,
+2785-EPJRM,lata,India,Meghalaya,Female,1992-04-04 00:00:00,,495192.0
+2803-NGMHY,Neha,,Gujarat,Female,1990-01-01 00:00:00,fitness,556816.0
+2870-MQXEP,vikram,India,Meghalaya,Male,1971-05-26 00:00:00,drama,
+2927-NCQVN,chhaya,,Madhya Pradesh,Female,2004-03-25 00:00:00,movie,
+3033-ETHPT,ravi,India,Uttar Pradesh,Male,1997-06-12 00:00:00,sports,625061.0
+3150-SBFHC,chhaya,Nepal,Lalitpur,Female,1983-06-16 00:00:00,,44782.0
+3258-DTOUN,anita,India,Madhya Pradesh,Women,1994-09-30 00:00:00,,
+3295-SKRJX,nitin,India,Kerala,Male,1975-10-04 00:00:00,reading,780873.0
+3404-QGCGO,radha,India,Gujarat,Female,1973-07-16 00:00:00,,
+3450-SFQGM,anil,,West Bengal,Male,1995-04-14 00:00:00,,139752.0
+3467-LIWHY,pranav,India,Bihar,Men,1983-05-06 00:00:00,,
+3483-RKXLG,amit,,Nagaland,Men,1984-04-25 00:00:00,music,599132.0
+3502-WXEAK,jay,India,West Bengal,Male,1978-07-08 00:00:00,,
+3608-ASBBA,Rohan,India,Assam,Men,1982-10-26 00:00:00,reading,
+3630-KGRJO,rahul,Nepal,Bagmati,Male,2004-04-15 00:00:00,,
+3644-FXJVW,hema,,Bihar,Female,1992-06-07 00:00:00,,157505.0
+3652-AFIWZ,kavita,India,Gujarat,Female,1996-08-19 00:00:00,cooking,
+3681-ZXLDV,indu,India,Maharashtra,Female,1996-10-10 00:00:00,job,388429.0
+3727-TLCQW,pooja,India,Nagaland,Female,1978-07-23 00:00:00,travel,572463.0
+3770-PJQQR,tarun,India,West Bengal,Male,1999-09-15 00:00:00,,661003.0
+3814-WJLVE,asha,India,Tamil Nadu,Female,1995-01-13 00:00:00,sports,
+3826-WKIMX,meena,India,Bihar,Female,1987-09-13 00:00:00,,
+3848-RFFAG,kabir,India,Nagaland,Men,1997-08-14 00:00:00,,
+3919-HCHHI,anita,India,Meghalaya,Female,1988-04-02 00:00:00,,610642.0
+3937-RQMUC,kabir,,Meghalaya,Male,1971-08-19 00:00:00,,
+3978-CUWPD,,India,Assam,Female,1976-01-08 00:00:00,reading,600756.0
+4022-VCWGM,naveen,,Bihar,Men,1989-03-09 00:00:00,,
+4040-TOTLP,ishaan,,Maharashtra,Men,1981-09-25 00:00:00,,357782.0
+4051-FADDR,pranav,,Telangana,Male,1979-10-31 00:00:00,,
+4065-GUCWW,varun,India,Delhi,Male,1993-07-28 00:00:00,,
+4088-RJOWZ,dev,,Uttar Pradesh,Men,2002-02-27 00:00:00,,
+4118-FSITY,Gauri,,Maharashtra,Female,2003-06-16 00:00:00,,716404.0
+4291-ELSOC,usha,India,Punjab,Female,1986-10-19 00:00:00,gaming,
+4351-KRHIT,uma,India,Telangana,Female,1970-02-26 00:00:00,,
+4352-VBEHT,rohan,,,Male,1980-10-18 00:00:00,,180560.0
+4460-NMCBL,hema,Nepal,Lalitpur,Female,1980-07-03 00:00:00,fitness,44681.0
+4557-VAUSI,sunita,India,Meghalaya,Female,1998-01-30 00:00:00,gaming,
+4573-JNRVI,kavita,India,Telangana,Women,1983-06-29 00:00:00,,
+4632-SLRYU,kiran,India,Uttar Pradesh,Female,1972-04-24 00:00:00,sports,505490.0
+4837-AVKAW,meena,Nepal,Pokhara,Female,2003-04-06 00:00:00,,44791.0
+5038-GGOCT,nisha,India,Tamil Nadu,Female,1986-02-18 00:00:00,,
+5050-JYZBJ,gauri,India,Punjab,Female,1983-03-30 00:00:00,drama,315722.0
+5138-BPNWE,nisha,,Meghalaya,Female,1976-04-12 00:00:00,,622037.0
+5168-KBXOS,Varun,India,Telangana,Male,1973-01-18 00:00:00,drama,119586.0
+5280-PAFRW,Anita,India,Gujarat,Women,1970-10-08 00:00:00,,
+5409-QRDXN,indu,India,Bihar,Female,1990-08-04 00:00:00,fitness,365022.0
+5413-BGRFD,geeta,Nepal,Kathmandu,Women,2001-07-12 00:00:00,drama,
+5590-AKMLJ,,India,Assam,Female,1982-02-28 00:00:00,,187960.0
+5632-LTISH,hema,India,Delhi,Female,1983-06-05 00:00:00,,701354.0
+5635-PUSNZ,lokesh,India,Nagaland,Male,1989-08-10 00:00:00,music,
+5733-FBYBA,sneha,,Punjab,Female,1978-05-02 00:00:00,,
+5763-HKXVN,radha,,Gujarat,Female,1989-12-13 00:00:00,,
+5813-UIWSH,kiran,India,Bihar,Female,2004-12-13 00:00:00,,
+5820-FGYQP,,India,Assam,Male,1973-06-14 00:00:00,,
+5873-JDNOU,indu,India,Punjab,Female,1999-03-16 00:00:00,,
+5930-FZNCB,nandini,,Bihar,Female,1982-07-29 00:00:00,gaming,492747.0
+6180-LIESO,harish,India,Delhi,Male,1988-05-09 00:00:00,job,
+6201-CHQXJ,uma,India,Punjab,Female,1994-05-22 00:00:00,,
+6211-RXQHO,naveen,,Bihar,Male,2003-10-06 00:00:00,,561366.0
+6246-KRVZM,hema,,Rajasthan,Female,1985-06-22 00:00:00,travel,
+6291-MGRAT,lokesh,,,Male,,,
+6302-WCJJH,lokesh,India,Punjab,Male,1990-09-23 00:00:00,music,534724.0
+6371-IRKEM,tarun,,Delhi,Male,1995-11-25 00:00:00,movie,
+6691-ISOER,jaya,India,Madhya Pradesh,Female,1997-09-10 00:00:00,,
+6755-ATIYU,usha,India,Punjab,Women,1978-05-02 00:00:00,,
+6797-KOKFK,dev,Nepal,Pokhara,Male,1978-10-02 00:00:00,gaming,
+6906-GCAOZ,Meena,India,Gujarat,Female,1977-07-18 00:00:00,,703128.0
+7062-JKWBQ,varun,India,,Male,1974-08-05 00:00:00,,422171.0
+7123-EASSZ,yash,India,Punjab,Male,1977-06-12 00:00:00,,255999.0
+7238-LFMXU,meena,India,Nagaland,Female,1976-01-31 00:00:00,,172166.0
+7260-VWCQO,swati,India,Punjab,Female,1986-10-30 00:00:00,,189185.0
+7269-EHAIB,Jaya,India,Delhi,Female,2002-10-15 00:00:00,,
+7373-GGQTN,,,Assam,Men,1985-06-02 00:00:00,travel,
+7397-DFIPF,tarun,India,Gujarat,Male,1977-02-17 00:00:00,,
+7454-HSSUR,gopal,,Maharashtra,Male,,job,191725.0
+7532-SLTZH,Ketan,India,Nagaland,Male,1974-08-18 00:00:00,,495417.0
+7622-XRELI,omkar,India,Uttar Pradesh,Male,1998-03-05 00:00:00,,
+7736-GOJXN,radha,India,Delhi,Female,1981-02-17 00:00:00,reading,740194.0
+7784-PTLXO,umesh,India,Telangana,Male,1992-03-14 00:00:00,,
+7843-LEBYM,seema,India,,Female,2004-07-22 00:00:00,movie,
+7973-EHZPO,usha,,Rajasthan,Female,1982-06-13 00:00:00,,434961.0
+7994-WABQX,karan,India,Telangana,Male,1972-08-06 00:00:00,music,200401.0
+8022-WLMIT,,,Kerala,Female,1993-06-17 00:00:00,reading,381841.0
+8056-ZMKIC,Tara,India,Delhi,Female,1992-04-03 00:00:00,,
+8165-YHSKM,umesh,Nepal,Kathmandu,Male,1980-12-20 00:00:00,,44720.0
+8270-LXLEW,nitin,India,West Bengal,Male,1982-03-03 00:00:00,movie,709299.0
+8288-GYWWJ,kiran,,West Bengal,Women,1973-11-16 00:00:00,reading,
+8318-GASVP,umesh,,Telangana,Male,1976-10-02 00:00:00,,
+8320-CEPRG,neha,India,Punjab,Female,1992-01-27 00:00:00,,259290.0
+8431-VAWMB,Naveen,,Bihar,Male,1973-05-11 00:00:00,fitness,705404.0
+8494-JTQTF,radha,,Uttar Pradesh,Female,1976-02-09 00:00:00,,224267.0
+8666-AVHRY,dev,India,Gujarat,Men,2001-08-11 00:00:00,fitness,
+8786-LKHGY,anita,India,Telangana,,1974-04-01 00:00:00,job,
+8817-UMVPI,naveen,India,Delhi,Male,1970-12-24 00:00:00,movie,
+8821-RYTFL,kabir,India,Bihar,Male,1992-04-03 00:00:00,,511321.0
+8849-CDJDF,pranav,India,Assam,Male,1972-09-26 00:00:00,,403367.0
+8935-CKAFN,indu,India,Assam,,1985-06-07 00:00:00,,636798.0
+8947-UXMHM,tara,India,Telangana,Female,1977-02-28 00:00:00,,369897.0
+8998-DHWMA,seema,India,Meghalaya,Female,1977-11-25 00:00:00,music,
+9012-ACGDU,juhi,India,Assam,Female,1994-04-27 00:00:00,,
+9125-FITBV,radha,India,West Bengal,Female,1972-09-02 00:00:00,travel,264888.0
+9132-GWLUR,jaya,India,Rajasthan,Female,1977-01-24 00:00:00,gaming,780319.0
+9157-PYXPS,geeta,India,Rajasthan,Female,,travel,710661.0
+9221-YCGOK,kabir,,Delhi,Male,1980-09-04 00:00:00,cooking,445040.0
+9240-YMGJP,Deepa,India,Nagaland,Female,2002-04-26 00:00:00,,
+9272-UJLJN,indu,India,,,1977-04-18 00:00:00,,
+9325-XLMHK,mahesh,India,West Bengal,Male,1996-08-24 00:00:00,,
+9355-OGMKC,deepa,India,,Female,1999-08-20 00:00:00,,
+9433-RYKSB,Rekha,India,Gujarat,Women,1973-09-04 00:00:00,,
+9554-DLGGA,kavita,India,Madhya Pradesh,Female,1981-10-25 00:00:00,music,391608.0
+9562-OIGRI,Mahesh,India,Punjab,Male,1994-01-08 00:00:00,job,
+9569-YAWOM,suresh,,Meghalaya,Male,1979-07-04 00:00:00,music,
+9619-YZRHB,vikram,India,,Male,1982-05-23 00:00:00,reading,
+9626-HZRLH,kabir,India,Gujarat,Male,1994-01-10 00:00:00,,
+9642-ZHQPT,sunita,India,,Female,1972-03-18 00:00:00,,
+9663-RYLOQ,pooja,India,West Bengal,Female,1982-02-01 00:00:00,gaming,744367.0
+9763-ZNZWA,vikram,,Rajasthan,Male,1993-07-08 00:00:00,,
+9766-UFNLL,jay,India,Nagaland,Men,2000-07-22 00:00:00,,
+9777-HCFFE,Karan,Nepal,Pokhara,Male,1979-12-06 00:00:00,music,44773.0
+9975-USIAK,asha,India,Gujarat,Female,2001-12-21 00:00:00,,
+9999-RIMIM,lokesh,India,Kerala,Male,1995-03-09 00:00:00,,

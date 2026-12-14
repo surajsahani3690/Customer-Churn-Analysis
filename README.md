@@ -120,6 +120,14 @@ Created visualizations using Matplotlib and Seaborn to identify patterns and com
 
 ## Chart's Screenshots
 
+![image alt]()
+![image alt]()
+![image alt]()
+![image alt]()
+![image alt]()
+![image alt]()
+![image alt]()
+![image alt]()
 
 ## Project Structure
 

@@ -134,11 +134,20 @@ Created visualizations using Matplotlib and Seaborn to identify patterns and com
 Customer-Churn-Analysis/
 │
 ├── data/
-│   └── exported_churn_data.csv
+│   └── db_customer.csv
+|   └── db_subscription.csv
+|   └── db_support.csv
 │
 ├── notebooks/
 │   └── Churn_Analysis.ipynb
 │
+|___ sql/
+|    └── analysis_queries.sql
+|
+|___ visualizations/
+|    └── screenshots.png
+|
+|
 ├── README.md
 │
 └── requirements.txt

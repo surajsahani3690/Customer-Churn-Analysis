@@ -121,7 +121,7 @@ Created visualizations using Matplotlib and Seaborn to identify patterns and com
 ## Chart's Screenshots
 
 ![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/8eba8018ff41712b9ca49bba642023b1ad0f695d/Screenshot%202026-12-14%20190434.png)
-![image alt]()
+![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/dc96152f3221d1ea9ce27b1a29e5688529ddf4e8/Screenshot%202026-12-14%20190504.png)
 ![image alt]()
 ![image alt]()
 ![image alt]()

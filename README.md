@@ -120,14 +120,14 @@ Created visualizations using Matplotlib and Seaborn to identify patterns and com
 
 ## Chart's Screenshots
 
-![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/8eba8018ff41712b9ca49bba642023b1ad0f695d/Screenshot%202026-12-14%20190434.png)
-![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/dc96152f3221d1ea9ce27b1a29e5688529ddf4e8/Screenshot%202026-12-14%20190504.png)
-![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/f2acffdbc5d00ad4cf33cf1d12c9ac7baf64b1a0/Screenshot%202026-12-14%20190535.png)
-![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/3c2ed845788978a14dab633bfe0cc41e280a5cc9/Screenshot%202026-12-14%20190640.png)
-![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/6f0d56f3985273f3a68c72ab760ecbd08b65278d/Screenshot%202026-12-14%20190708.png)
-![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/eb1be0f8751340eececc4a062a22f696f1992a24/Screenshot%202026-12-14%20190848.png)
-![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/0f25f5d91a6cc89475ee017386fbcc3518bc541b/Screenshot%202026-12-14%20190936.png)
-<img width="1317" height="418" alt="Screenshot 2026-12-14 190936" src="https://github.com/user-attachments/assets/1a51f1b6-75a7-4fe1-859c-59b1a4d234a8" />
+<img width="952" height="403" alt="Screenshot 2026-12-14 190434" src="https://github.com/user-attachments/assets/f42cb720-28b6-496d-b3cf-dbcc7ab45412" />
+<img width="710" height="506" alt="Screenshot 2026-12-14 190504" src="https://github.com/user-attachments/assets/c3ecc489-7bd3-4a42-a6a1-468b678aca9d" />
+<img width="1272" height="497" alt="Screenshot 2026-12-14 190535" src="https://github.com/user-attachments/assets/7cb814c9-dd4b-4589-b855-3570e6e6f686" />
+<img width="841" height="635" alt="Screenshot 2026-12-14 190640" src="https://github.com/user-attachments/assets/0f7b715a-6c7b-4e57-9d06-6ded2771cade" />
+<img width="801" height="637" alt="Screenshot 2026-12-14 190708" src="https://github.com/user-attachments/assets/eb713b51-82a7-430a-8b95-48baa136527b" />
+<img width="840" height="842" alt="Screenshot 2026-12-14 190848" src="https://github.com/user-attachments/assets/e46f12e6-75a3-4ba1-8f39-e9274f527873" />
+<img width="1317" height="418" alt="Screenshot 2026-12-14 190936" src="https://github.com/user-attachments/assets/3e8fc273-fc7a-41c4-bb4a-c4e547b840a5" />
+
 
 ## Project Structure
 

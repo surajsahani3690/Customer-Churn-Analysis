@@ -118,6 +118,9 @@ Created visualizations using Matplotlib and Seaborn to identify patterns and com
 
 7. The correlation between support escalations and churn was calculated as 0.47. This indicates a positive association in the analyzed sample, not proof of causation.
 
+## Chart's Screenshots
+
+
 ## Project Structure
 
 ```text

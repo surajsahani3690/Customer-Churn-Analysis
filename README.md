@@ -121,13 +121,12 @@ Created visualizations using Matplotlib and Seaborn to identify patterns and com
 ## Chart's Screenshots
 
 ![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/474d486d54af5513354516ff196917993d5861c6/visualizations/Screenshot%202026-12-14%20190434.png)
-![image alt]()
-![image alt]()
-![image alt]()
-![image alt]()
-![image alt]()
-![image alt]()
-![image alt]()
+![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/82cc9c8c8f00ce6859c3c469d56deb9899232fa6/visualizations/Screenshot%202026-12-14%20190504.png)
+![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/82cc9c8c8f00ce6859c3c469d56deb9899232fa6/visualizations/Screenshot%202026-12-14%20190535.png)
+![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/82cc9c8c8f00ce6859c3c469d56deb9899232fa6/visualizations/Screenshot%202026-12-14%20190640.png)
+![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/82cc9c8c8f00ce6859c3c469d56deb9899232fa6/visualizations/Screenshot%202026-12-14%20190708.png)
+![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/82cc9c8c8f00ce6859c3c469d56deb9899232fa6/visualizations/Screenshot%202026-12-14%20190848.png)
+![image alt](https://github.com/surajsahani3690/Customer-Churn-Analysis/blob/82cc9c8c8f00ce6859c3c469d56deb9899232fa6/visualizations/Screenshot%202026-12-14%20190936.png)
 
 ## Project Structure
 
